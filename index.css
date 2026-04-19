@@ -1,0 +1,2244 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   overflow-x: hidden;
+  /*  display: flex;
+    justify-content: center;
+    align-items: center;*/
+}
+
+
+
+
+/* frist container*/
+.container{
+    width: 100%;
+    min-height: 100vh;
+   /* border: 2px solid black;*/
+    display: flex;
+    /*justify-content: center;
+    align-items: center;*/
+    flex-direction: column;
+    /*adding this line */
+    padding-top: 90px;
+}
+/* RESET */
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+    width: 100%;
+    height: 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:#05070D;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 0 15px;
+    z-index: 1000;
+}
+
+/* LOGO */
+.navsymbole{
+    height: 60px;
+}
+
+.navsymbole img{
+    height: 100%;
+}
+
+/* DESKTOP MENU */
+.navchild{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.navchild a{
+    color:white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* MENU BUTTON (☰) */
+.menu-btn{
+    display: none;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+}
+
+/* HIDDEN CHECKBOX */
+#menu-toggle{
+    display:none;
+}
+
+/* MOBILE MENU */
+#menubutton{
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 90px;
+    left: 0;
+    width: 100%;
+    background:#222;
+}
+
+#menubutton a{
+    color:white;
+    text-decoration:none;
+    padding: 12px;
+    border-bottom:1px solid #444;
+}
+
+/* TOGGLE */
+#menu-toggle:checked ~ #menubutton{
+    display:flex;
+}
+
+/* ========================= */
+/* 📱 MOBILE + TABLET (0–900px) */
+/* ========================= */
+@media screen and (max-width:900px){
+
+    .navchild{
+        display: none;
+    }
+
+    .menu-btn{
+        display: block;
+    }
+}
+
+/* ========================= */
+/* 💻 LAPTOP (901px+) */
+/* ========================= */
+@media screen and (min-width:901px){
+
+    .menu-btn{
+        display:none;
+    }
+
+    #menubutton{
+        display:none !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+/*    Second container   */
+.secondcontainer{
+    width: 100%;
+   min-height: 800px;
+   /* border: 2px solid black;*/
+    display: flex;
+     background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+                url('https://images.indianexpress.com/2025/12/Bitcoin-crash.jpg?w=1200');
+    background-size: cover;
+}
+#Home12{
+    width: 550px;
+    height: 650px;
+   /* border: 2px solid white;*/
+    margin-left: 200px;
+    margin-top: 120px;
+
+}
+
+.IcoLanding{
+    color: orange;
+    animation-name: Ico;
+     animation: fadeIn 3s ease forwards; 
+    opacity: 0px;
+   
+}
+@keyframes Ico{
+    from{
+        opacity: 0px;
+    }
+    to{
+        opacity: 1px;
+    }
+}
+.yourcrypto{
+    color: white;
+    font-size: 50px;
+    animation-name: heading;
+    animation: fadeIn 3s ease forwards; 
+    opacity: 0px;
+}
+@keyframes heading{
+    from{
+        opacity: 0px;
+    }
+    to{
+        opacity: 1px;
+    }
+}
+.Description{
+    color: white;
+}
+.ICOEnds{
+    color:white;
+}
+.fristone{
+  color:white;
+  font-size: 50px;  
+  position: relative;
+  left:0px
+
+}
+.secondone{
+    color:white;
+    font-size: 50px;
+    position: relative;
+    left:25px;
+}
+.thirdone{
+    color: white;
+    font-size: 50px;
+     position: relative;
+    left:50px;
+}
+.frouthone{
+    color:white;
+    font-size: 50px;
+     position: relative;
+    left:75px;
+}
+.fiveone{
+    color: white;
+    font-size: 50px;
+      position: relative;
+    left:113px;
+}
+.weeks{
+    color: white;
+    font-size: 20px;
+    
+}
+.days{
+    color: white;
+    font-size: 20px;
+    position: relative;
+    left:25px;
+}
+.hours{
+    color: white;
+    font-size: 20px;
+    position: relative;
+    left:50px;
+}
+.mintues{
+    color: white;
+    font-size: 20px;
+    position: relative;
+    left:70px;
+}
+.seconds{
+    color: white;
+    font-size: 20px;
+    position: relative;
+    left:90px;
+}
+#BUYTOKENSBUTTON{
+    background-color: orange;
+    padding: 20px;  
+    border-radius: 10px;
+    position: relative;
+    width: 150px;
+    top: 30px;
+
+    opacity: 0;  
+    animation-delay: 3s;
+    animation: fadeIn 5s ease forwards;  
+}
+
+/* animation */
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        scale: 0;
+    }
+    to{
+        opacity: 1;
+        scale: 1;
+    }
+}
+
+#WHITEPAPER{
+    padding :20px;
+    border-radius: 10px;
+    position: relative;
+    left:40px;
+    width: 190px;
+    top:30px;
+    
+    opacity: 0;  
+
+    animation: fadeIn 3s ease forwards;  
+}
+/*animations*/
+@keyframes whitepaper{
+     from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+
+
+.TOKENPRICE{
+    color:white;
+    position: relative;
+    top:25px;
+    
+}
+.symbolesbottom{
+    display: flex;
+    position: relative;
+    top:30px;
+    gap:30px;
+
+}
+
+@media screen and (max-width:600px){
+    #Home12{
+        margin-left: 20px;   
+        width: 90%;          
+    }
+    .yourcrypto{
+        font-size: 30px;
+    }
+   .weeks{
+    position: relative;
+    left:0px;
+    top:-250px;
+   }
+    .secondone{
+        position: relative;
+        left:80px;
+        top:-57px;
+    }
+    .days{
+        position: relative;
+        left:80px;
+        top:-273px;
+    }
+    .hours{
+        position: relative;
+        left:160px;
+        top:-295px;
+    }
+    .mintues{
+        position: relative;
+        left:240px;
+        top:-315px
+    }
+    .thirdone{
+        position: relative;
+        left:160px;
+        top:-115px;
+    }
+    .frouthone{
+        position: relative;
+        left: 240px;
+        top:-170px;
+    }
+    .fiveone{
+        position: relative;
+        left:0px;
+        top:-140px;
+    }
+    .seconds{
+        position: relative;
+        left: 0px;
+        top:-255px;
+    }
+    #BUYTOKENSBUTTON{
+        position: relative;
+        left:0px;
+        top:-250px;
+    }
+    #WHITEPAPER{
+        position: relative;
+        left:0px;
+        top:-250px;
+    }
+    .TOKENPRICE{
+        position: relative;
+        left: 0px;
+        top:-250px;
+    }
+    .symbolesbottom{
+        position: relative;
+        left: 0px;
+        top:-240px;
+    }
+    
+}
+@media screen and (max-width:600px){
+    #Home12{
+        display: flex;
+        flex-direction: column;
+    }
+
+    #BUYTOKENSBUTTON{
+         width: 150px;
+        margin-top: 10px;
+        left: 0; 
+    }
+    #WHITEPAPER{
+        width: 190px;
+        margin-top: 10px;
+        left: 0; 
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/*third container*/
+
+
+
+#services{
+    width: 100%;
+    height: auto;
+   /* border: 2px solid black;*/
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap:20px;
+    align-items: center;
+    background-color: #222;
+}
+.thirdcontainerrow1{
+    width: 1200px;
+   min-height: 400px;
+    /*border: 2px solid black;*/
+    display: flex;
+    justify-content: space-around;
+}
+.thirdcontainerrow2{
+    width: 1200px;
+    min-height: 400px;
+   /* border: 2px solid black;*/
+     display: flex;
+    justify-content: space-around;
+}
+.item{
+    width: 350px;
+    height: 100%;
+   /* border: 2px solid black;*/
+    border-radius: 10px;
+    background-color: black;
+    color:white;
+}
+.item10{
+    width: 350px;
+    height: 100%;
+   /* border: 2px solid black;*/
+    border-radius: 10px;
+    background-color: black;
+    color:white;
+}
+#ch2{
+    font-size: 80px;
+    /* position: relative;*/
+    /* left:130px;*/
+     color: orange;
+     animation-name: symbolethird;
+     
+    opacity: 0;  
+    
+    animation: fadeIn 3s ease forwards;  
+}
+.item,
+.item10{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   
+    align-items: center;       
+}
+.thirdch1{
+    color:orange;
+  
+}
+@keyframes sysmbolethird{
+    from{
+            top:-100px;
+            opacity: 0;
+    }
+    to{
+        top:0;
+        opacity: 1;
+    }
+}
+@media screen and (max-width:600px){
+
+    .thirdcontainerrow1,
+    .thirdcontainerrow2{
+        width: 100%;              
+        height: auto;             
+        flex-direction: column;   
+        align-items: center;
+        gap: 20px;                
+    }
+
+    .item,
+    .item10{
+        width: 90%;               
+        height: auto;             
+    }
+}
+
+@media screen and (min-width:600px) and (max-width:900px){
+
+    .thirdcontainerrow1,
+    .thirdcontainerrow2{
+        width: 100%;            
+        flex-wrap: wrap;         
+        justify-content: space-around;
+    }
+
+    .item,
+    .item10{
+        width: 30%;              
+    }
+}
+.item1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   
+    align-items: center;       
+    text-align: center;       
+    padding: 20px;
+}
+
+#eyeglass{
+    font-size: 100px;
+     /*position: relative;
+     left:130px;*/
+     color: orange;
+}
+.item1{
+background-color: #222;
+}
+.thirdch1{
+    font-size: 30px;
+    text-align: center;
+}
+.para{
+    font-size: 20px;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*frouth container */
+
+#Roadmap{
+    width: 100%;
+   min-height: auto;
+   /* border: 2px solid black;*/
+    background-color: #242424;
+}
+.frouthrow1{
+    width: 100%;
+    height: 600px;
+   /* border: 2px solid black;*/
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.frouthrow2{
+    width: 100%;
+    /*to change height to min-height*/
+    min-height: 900px;
+   /* border: 2px solid black;*/
+    display: flex;
+    align-items: center;
+    gap:5px;
+
+     
+}
+.frouthrowfrist{
+    width: 800px;
+    height: 550px;
+  /*  border: 2px solid black;*/
+}
+.frouthrowsecond{
+    width: 800px;
+    /*to change height to min-height*/
+    height: 800px;
+  /*  border: 2px solid black;*/
+    /*  flex-wrap: wrap;   
+    justify-content: center;*/
+}
+.tokendistribution{
+    text-align: center;
+    font-size: 50px;
+    color:white;
+}
+.frouthpara{
+    text-align: center;
+    font-size: 20px;
+    color:white;
+}
+.comunitypadding{
+    width: 450px;
+    height: 2px;
+    background-color: black;
+    margin-bottom: 10px;
+   /* color:white;*/
+}
+.comunitypadding{
+     width: 0px;
+    height: 6px;
+    border-radius: 10px;
+    background-color: orange;
+    margin-bottom: 10px;
+    animation: comunitypadding 2.5s ease forwards;
+}
+@keyframes comunitypadding{
+    from{
+        width: 0px;
+    }
+    to{
+        width: 350px;
+        
+   
+    }
+}
+
+.Teampadding{
+width: 450px;
+    height: 2px;
+    background-color: black;
+    margin-bottom: 10px;
+   /* color:white;*/
+}
+ .Teampadding{ 
+    width: 0px;
+    height: 6px;
+    border-radius: 10px;
+    background-color: orange;
+    margin-bottom: 10px;
+    animation: Teampadding1 2.5s ease forwards;
+}
+@keyframes Teampadding1{
+    from{
+        width: 0px;
+    }
+    to{
+        width: 300px;
+     
+   
+    }
+}
+
+.Tokenpadding{
+  width: 450px;
+    height: 2px;
+    background-color: black;
+    margin-bottom: 10px;
+    /*color:white;*/
+}
+.Tokenpadding{
+     width: 0px;
+    height: 6px;
+    border-radius: 10px;
+    background-color: orange;
+    margin-bottom: 10px;
+    animation: Teampadding 2.5s ease forwards;
+}
+@keyframes Teampadding{
+    from{
+        width: 0px;
+    }
+    to{
+        width: 400px;
+        
+   
+    }
+}
+
+
+
+.Marketing{
+   width: 450px;
+    height: 2px;
+    background-color: black;
+    margin-bottom: 10px;
+    
+}
+
+.padding1{
+    font-size: 20px;
+    color:white;
+}
+.line{
+    width: 450px;
+    height: 2px;
+    background-color: black;
+    margin-bottom: 10px;
+    animation-name: marketing;
+}
+.line{
+    width:0px;
+    height: 6px;
+    border-radius: 10px;
+    background-color: orange;
+    margin-bottom: 10px;
+    animation: marketing 2.5s ease forwards;
+}
+
+@keyframes marketing{
+    from{
+        width: 0px;
+    }
+    to{
+        width: 100px;
+    }
+}
+
+
+
+
+
+
+
+.percentage77{
+    position: relative;
+    left:320px;
+    top:0px;
+    font-size: 20px;
+    font-weight: 20px;
+}
+.percentage65{
+        position: relative;
+    left:240px;
+    top:0px;
+    font-size: 20px;
+    font-weight: 20px;
+}
+.percentage88{
+        position: relative;
+    left:225px;
+    top:0px;
+    font-size: 20px;
+    font-weight: 20px;
+}
+.percentage10{
+        position: relative;
+    left:330px;
+    top:0px;
+    font-size: 20px;
+    font-weight: 20px;
+}
+.imagefrouth{
+    position: relative;
+    left:-700px;
+    animation: imagefrouth 2.5s ease forwards;
+}
+@keyframes imagefrouth{
+    from{
+        left:-700px;
+    }
+    to{
+        left:0px;
+    }
+}
+
+/*  fristrow2 */
+
+.symbolefrouth{
+    position: relative;
+    bottom:-60px;
+    left:100px; 
+  
+}
+.symbolefrouth i{
+    font-size: 30px;
+    color: orange;
+}
+.symbolefrouth:hover i{
+    color: blue;
+}
+.same{
+    padding-left: 140px;
+    margin: 5px;
+    color:white;
+   
+}
+.same1{
+    position: relative;
+    left:0px;
+    
+}
+.same1:hover{
+  left:20px;  
+}
+.headingfrouth{
+    text-align: center;
+    color:white;
+}
+
+
+.frouthrowsecond{
+    position: relative;
+}
+
+/* hide checkbox */
+#play-toggle{
+    display: none;
+}
+
+/* image container */
+.video-box{
+    display: block;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    position: relative;
+}
+
+.video-box img{
+    width: 100%;
+    height: 100%;
+}
+
+/* play button center */
+.play-btn{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 60px;
+    color: white;
+}
+
+/* iframe */
+.frouthrowsecond iframe{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: none;
+}
+
+
+#play-toggle:checked ~ iframe{
+    display: block;
+}
+
+
+#play-toggle:checked ~ .video-box{
+    display: none;
+}
+
+.video-box{
+    position: relative;
+    transform: translateX(700px); 
+    animation: slideLeft 3s ease forwards;
+}
+
+@keyframes slideLeft{
+    from{
+        transform: translateX(700px);
+    }
+    to{
+        transform: translateX(0);
+    }
+}
+@media screen and (min-width:600px) and (max-width:900px){
+
+    .frouthrow2{
+        flex-direction: column;   
+        align-items: center;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .frouthrowfrist,
+    .frouthrowsecond{
+        width: 90%;      
+        height: auto;    
+    }
+
+    
+    .video-box{
+        width: 100%;
+        height: auto;
+    }
+
+    .video-box img{
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+  
+    .frouthrowsecond iframe{
+        position: relative;
+        width: 100%;
+        height: 400px;   
+    }
+}
+@media screen and (max-width:600px){
+
+    #fourthcontainer{
+        padding: 10px;
+    }
+
+    .frouthrow1,
+    .frouthrow2{
+        flex-direction: column;  
+        height: auto;
+        gap: 20px;
+    }
+
+    .frouthrowfrist,
+    .frouthrowsecond{
+        width: 100%;
+        height: auto;
+    }
+
+   
+    .imagefrouth{
+        position: static;
+        width: 100%;
+    }
+
+    .imagefrouth img{
+        width: 100%;
+        height: auto;
+    }
+
+    .tokendistribution{
+        font-size: 28px;
+    }
+
+    .frouthpara{
+        font-size: 14px;
+        padding: 10px;
+    }
+
+  
+    .comunitypadding,
+    .Teampadding,
+    .Tokenpadding,
+    .line{
+        width: 100%;
+    }
+
+    .percentage77,
+    .percentage65,
+    .percentage88,
+    .percentage10{
+        position: static;
+        display: block;
+        text-align: right;
+    }
+
+   
+    .same{
+        padding-left: 10px;
+    }
+
+    .symbolefrouth{
+        left: 10px;
+        bottom: 0;
+    }
+
+    
+    .frouthrowsecond iframe{
+        position: relative;  
+        width: 100%;
+        height: 250px;
+        display: none;
+    }
+
+    .video-box{
+        transform: none;
+        width: 100%;
+    }
+}
+
+
+
+
+/*five container */
+
+
+
+#Experts{
+width: 100%;
+min-height:1000px;
+/*border : 2px solid black;*/
+background-color: #242424;
+
+
+ 
+
+
+}
+.fivecontainerrow1{
+   
+    width: 100%;
+    min-height: 450px;
+    /*border: 2px solid black;*/
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.fivecontainerrow2{
+    width: 100%;
+    min-height: 450px;
+   /* border: 2px solid black;*/
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.fivecontainerrow1frsit{
+    width: 350px;
+    height: 450px;
+   /* border: 2px solid black;*/
+}
+.fivecontainerrow1second{
+    width: 350px;
+    height: 450px;
+   /* border: 2px solid black;*/
+}
+.fivecontainerrow0{
+    width: 100%;
+    height:90px;
+    /*border: 2px solid black;*/
+}
+.fivecontainerh3{
+    text-align: center;
+    color:orange;
+}
+.fivecontainerh1{
+    text-align: center;
+    position: relative;
+    top:-15px;
+    color: white;
+}
+.fiveimage{
+    height: 300px;
+}
+.imagebottom1{
+    position: relative;
+    top:-20px;
+    color: white;
+    
+}
+.imagebottom2{
+    position: relative;
+    top:-40px;
+    color:orange
+}
+
+.imagebottom3{
+    position: relative;
+    top:-60px;
+    color:white;
+}
+.fivesymbole1,
+.fivesymbole2,
+.fivesymbole3 {
+    color: white;
+    font-size: 25px;
+    display: inline-block;
+    margin-right: 10px;
+    cursor: pointer;
+    position: relative;
+    top: -60px;  
+}
+
+.fiveimage img{
+    cursor: pointer;
+}
+
+
+.fiveimage img:active{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(1.5);
+    width: auto;
+    height: auto;
+    max-width: 90%;
+    max-height: 90%;
+    z-index: 9999;
+    background-color: rgba(0,0,0,0.8);
+    padding: 20px;
+}
+@media screen and (min-width:600px) and (max-width:900px){
+
+    .fivecontainerrow1,
+    .fivecontainerrow2{
+        flex-wrap: wrap;             
+        justify-content: center;
+        gap: 20px;
+        height: auto;
+    }
+
+    .fivecontainerrow1frsit,
+    .fivecontainerrow1second{
+        width: 30%;                
+        height: auto;
+    }
+
+    .fiveimage{
+        height: 200px;               
+    }
+
+    .imagebottom1{
+        font-size: 18px;
+    }
+
+    .imagebottom2{
+        font-size: 14px;
+    }
+
+    .imagebottom3{
+        font-size: 12px;
+    }
+
+    .fivesymbole1,
+    .fivesymbole2,
+    .fivesymbole3{
+        font-size: 18px;
+    }
+}
+@media screen and (max-width:600px){
+
+    .fivecontainerrow1,
+    .fivecontainerrow2{
+        flex-direction: column;   
+        align-items: center;
+        height: auto;
+        gap: 20px;
+    }
+
+    .fivecontainerrow1frsit,
+    .fivecontainerrow1second{
+        width: 90%;              
+        height: auto;
+    }
+
+    .fiveimage{
+        height: auto;
+    }
+
+    .fiveimage img{
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+    .imagebottom1{
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .imagebottom2{
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .imagebottom3{
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .fivesymbole1,
+    .fivesymbole2,
+    .fivesymbole3{
+        display: inline-block;
+        text-align: center;
+        font-size: 20px;
+    }
+}
+
+
+
+
+
+/*six container */
+
+#Blog{
+    width:100%;
+    min-height:800px;
+   /* border: 2px solid black;*/
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #242424;
+    /*change this line */
+    flex-wrap: wrap;
+}
+.sixcontainerrow1{
+    /*change this line */
+    width:23%;
+   min-height: 600px;
+   /* border: 2px solid black;*/
+    position: relative;
+    top:50px;
+}
+.sixsymbole1{
+    position: relative;
+    top:10px;
+}
+.sixsymbole2{
+    position: relative;
+    top:-24px;
+    left:50px;
+}
+.sixsymbole3{
+    position: relative;
+    top:-55px;
+    left:105px
+}
+.sixbottom{
+    color:white;
+}
+.sixbottom1{
+    color:orange
+}
+.sixbottom2{
+    color:white;
+}
+
+
+
+
+@media screen and (min-width:600px) and (max-width:900px){
+
+    .sixcontainer{
+        justify-content: center;
+    }
+
+    .sixcontainerrow1{
+        width: 22%;   
+    }
+}
+
+
+
+@media screen and (max-width:600px){
+
+    .sixcontainer{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px;
+        height: auto;
+        /*overflow-x: hidden;*/
+    }
+
+    .sixcontainerrow1{
+        width: 90%;
+        height: auto;
+    }
+
+    .sixsymbole1,
+    .sixsymbole2,
+    .sixsymbole3{
+        position: relative;
+        left: 0;
+        top: 0;
+        display: inline-block;
+        margin-right: 10px;
+    }
+
+    .sixbottom,
+    .sixbottom1,
+    .sixbottom2{
+        text-align: center;
+        display: block;
+    }
+}
+
+
+
+/*seven container */
+
+.sevencontainer{
+    width: 100%;
+    min-height: 800px;
+   /* border: 2px solid black;*/
+   
+    display: flex;
+    justify-content: space-evenly; 
+    align-items: center;
+    flex-wrap: wrap;
+     column-gap:10px;
+     background-color: #242424;
+}
+
+
+.seven{
+    width: 100%;
+    height: 200px;
+    /*border: 2px solid black;*/
+    border-radius: 10px;
+    
+}
+.publiccations{
+    color:white;
+    text-align: center;
+    font-size: 60px;
+}
+.andpartners{
+    color: orange;
+    text-align: center;
+}
+.sevencontainer2{
+    background-image: url(//jevelin.shufflehound.com/crypto/wp-content/uploads/sites/19/2018/04/Group-147.jpg);
+    background-repeat: no-repeat;
+    background-position: 13% 45%;
+    background-size: 150px;
+  
+}
+.sevencontainer3{
+    background-image: url(//jevelin.shufflehound.com/crypto/wp-content/uploads/sites/19/2018/04/Group-148.jpg);
+    background-repeat: no-repeat;
+ background-position: 13% 45%;
+    background-size: 150px;
+  
+}
+.number{
+   position: relative;
+   font-size: 40px;
+   left:100px;
+   top:37px;
+   color:white;
+}
+.number2{
+    position: relative;
+    font-size: 40px;
+    left:330px;
+    top:-80px;
+    color:white;
+}
+.number3{
+    position: relative;
+    font-size: 25px;
+    left:330px;
+    top:-100px;
+    color:white;
+}
+.number4{
+    position: relative;
+    left:570px;
+    top:-200px;
+    color:white;
+}
+
+.sevencontainer4{
+     display: flex;
+    justify-content: center;   
+    gap: 100px;                 
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.sevencontainer4 img{
+    width: 130px;
+    height: auto;
+}
+@media screen and (min-width:600px) and (max-width:900px){
+    .sevencontainer{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .seven{
+        width: 80%;   
+        height: auto;
+    }
+    .sevencontainer3{
+    background-image: url(//jevelin.shufflehound.com/crypto/wp-content/uploads/sites/19/2018/04/Group-148.jpg);
+    background-repeat: no-repeat;
+ background-position: 13% 45%;
+    background-size: 100px;
+    margin-top: -70px;
+  
+}
+.sevencontainer2{
+    background-image: url(//jevelin.shufflehound.com/crypto/wp-content/uploads/sites/19/2018/04/Group-147.jpg);
+    background-repeat: no-repeat;
+    background-position: 13% 45%;
+    background-size: 100px;
+        margin-top: -70px;
+  
+}
+
+
+
+    .number, .number2, .number3, .number4{
+        position: static;
+        text-align: left;
+        margin: 5px 0;
+    }
+    .number{
+        margin-top:60px;
+    }
+    .number2{
+       margin-left: 180px;
+       margin-top: -20px;
+    }
+    .number3{
+        margin-left: 180px;
+    }
+    .number4{
+        margin-top: 60px;
+    }
+}
+@media screen and (max-width:600px){
+    .sevencontainer{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .seven{
+        width: 95%;  
+        height: auto;
+    }
+
+    .number, .number2, .number3, .number4{
+        position: static;
+        text-align: left;
+        margin: 5px 0;
+        
+    }
+    .number{
+        font-size: 30px;
+        margin-left: 10px;
+        margin-top: 30px;
+    }
+    .number2{
+        font-size: 30px;
+        margin-left: 140px;
+        margin-top: -60px;
+
+    }
+    .number3{
+        font-size: 20px;
+        margin-left: 140px;
+    }
+    .number4{
+      font-size: 15px;
+      margin-top: 50px;
+    }
+    .sevencontainer2{
+    background-image: url(//jevelin.shufflehound.com/crypto/wp-content/uploads/sites/19/2018/04/Group-147.jpg);
+    background-repeat: no-repeat;
+    background-position: 15% 5%;
+    background-size: 80px;
+  
+}
+}
+/*.marquee {
+    width: 100%;
+    overflow: hidden;
+}
+
+.marquee-content {
+    display: flex;
+    gap: 40px;
+    width: max-content;
+    animation: scrollLeft 15s linear infinite;
+}
+
+.marquee-content img {
+    width: 100px;
+    height: auto;
+}
+
+@keyframes scrollLeft {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}*/
+
+/*eightname*/
+.eightname{
+    width: 100%;
+    min-height:150px;
+   /* border:2px solid black;*/
+    background-color: #242424;
+}
+.readour{
+    color:orange;
+    text-align: center;
+}
+.market{
+    color:white;
+    text-align: center;
+}
+
+
+
+/*eight conatainer */
+
+.eightcontainer{
+    width: 100%;
+    min-height: 1000px;
+    border: 2px solid black;
+    background-color: #242424;
+}
+.row1{
+    width: 100%;
+    min-height: 500px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: space-evenly;
+}
+.row2{
+    width: 100%;
+    min-height: 500px;
+   border: 2px solid black;
+    display: flex;
+    justify-content: space-evenly;
+}
+.frist{
+    width: 400px;
+    height: 500px;
+    border: 2px solid black;
+}
+.second{
+    width: 400px;
+    height: 500px;
+    border: 2px solid black;
+    
+}
+.num1{
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+    height: 70px;
+    line-height: 70px;
+    width: 70px;
+    background-color: #f4f4f4;
+    border-radius: 100px;
+}
+.num2{
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+    height: 70px;
+    line-height: 70px;
+    width: 70px;
+    background-color: #f4f4f4;
+    border-radius: 100px;
+}
+.num3{
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+    height: 70px;
+    line-height: 70px;
+    width: 70px;
+    background-color: #f4f4f4;
+    border-radius: 100px;
+}
+.numb1{
+     font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+    height: 20px;
+    line-height: 70 px;
+    width: 20px;
+    background-color: orange;
+    border-radius: 100px;
+    margin-top: -99px;
+    margin-left: 40px;
+}
+
+.sep{
+    color:white;
+    margin-top: 60px;
+    margin-left: 16px;
+}
+.sep:hover{
+    color:orange;
+}
+.Bitcoin{
+    color:white;
+    margin-top: -130px;
+    margin-left: 90px;
+}
+.Bitcoin:hover{
+    color:orange;
+}
+.paraBitcoin{
+    color:white;
+    font-size: 15px;
+    margin-top: 50px;
+    text-align: center;
+    line-height: 33px;
+}
+.sales{
+    color:white;
+    margin-left: 40px;
+    margin-top: 30px;
+    font-size: 30px;
+}
+ bi-arrow-right-square{
+margin-left: -50px;
+}
+.sales:hover{
+    color:orange
+}
+
+@media screen and (min-width:600px) and (max-width:900px){
+
+    .row1,
+    .row2{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+      
+    }
+
+    .frist,
+    .second{
+        width: 48%;   
+        height: auto;
+    }
+}
+
+
+
+
+
+@media screen and (max-width:600px){
+
+    .row1,
+    .row2{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .frist,
+    .second{
+        width: 90%;   
+        height: auto;
+    }
+}
+
+
+
+
+/*nine container */
+
+#ninecontainer{
+    width: 100%;
+    min-height: 100vh;
+   /* border: 2px solid black;*/
+    display: flex;
+   justify-content: center;
+    align-items: center;
+    background-image: url(https://img.pikbest.com/photo/20240523/forex-trading-statistic-chart-diagram-scene-show-in-laptop-screen-background_10579485.jpg!sw800);
+    background-repeat: no-repeat;
+      background-size: cover;
+              
+    
+}
+.nineinner{
+    width: 500px;
+    min-height: 700px;
+  /*  border: 2px solid black;*/
+    /* ekkada nenu change chesanu*/
+    margin-left: 400px;
+    margin-top: -450px;
+}
+.subscribe{
+    text-align: center;
+    color:white;
+    font-size: 50px;
+}
+.paranine{
+    color:white;
+    font-size: 20px;
+}
+input{
+    font-size: 23px;
+    height: 35px;
+    border-radius: 10px;
+    margin-top: 60px;
+     display: inline-block;
+}
+.subscribe1{
+    background-color: orange;
+    font-size: 27px;
+    border-radius: 10px;
+    margin-left:310px;
+    margin-top: -90px;
+    color:white;
+
+}
+.FOLLOW{
+    color:white;
+    text-align: center;
+}
+.nine{
+  
+}
+.facebook{
+   
+}
+.twitter{
+    margin-left: 70px;
+    margin-top: -33px;
+}
+.linkedin{
+    margin-left: 140px;
+    margin-top: -35px;
+}
+.google{
+    margin-left: 210px;
+    margin-top: -36px;
+}
+.gmail{
+    margin-left: 280px;
+    margin-top: -34px;
+}
+.telegram{
+    margin-left: 360px;
+    margin-top: -35px;
+}
+
+
+
+/*nine row1 */
+.ninerow1{
+    width: 50%;   
+    padding-right: 200px;
+    margin: 0;   
+    min-height: 600px;
+    margin-top: 550px;
+    display: block;
+   /* border: 2px solid black;*/
+    background-color: #242424;
+       position: relative;
+    animation: slideUp 2s ease forwards;
+}
+@keyframes slideUp{
+    from{
+        transform: translateY(200px);
+        opacity: 0;
+    }
+    to{
+        transform: translateY(0);
+        opacity: 1;
+        left:0px;
+       
+    }
+}
+
+
+
+@media screen and (max-width:600px){
+
+    #ninecontainer{
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        padding: 20px !important;
+        min-height: auto !important;
+        overflow-x: hidden !important;   
+    }
+
+    .nineinner{
+        width: 100% !important;
+        margin: 0 !important;
+    }
+
+    .ninerow1,
+    .ninerow2{
+        width: 100% !important;
+        max-width: 500px !important;
+        margin: 10px 0 !important;
+        padding: 15px !important;
+        background-color: #242424;
+        border-radius: 10px;
+    }
+.ninerow1{
+        width: 90% !important;
+        margin-left: 0 !important;     
+        margin-right: auto !important; 
+        
+        position: static !important;  
+        left: 0 !important;
+        transform: none !important;
+    }
+
+  
+    .ninerow1{
+        margin-top: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    .ninerow2{
+        margin-top: 0 !important;
+        padding-right: 0 !important;
+        left: 0 !important;
+    }
+
+    .nineinner{
+        margin-left: 0 !important;
+        margin-top: 0 !important;
+    }
+
+    /* input + button fix */
+    input{
+        width: 100% !important;
+        margin-top: 20px !important;
+    }
+
+    .subscribe1{
+        width: 100% !important;
+        margin: 10px 0 !important;
+    }
+
+}
+#ninecontainer{
+    overflow-x: hidden !important;
+}
+
+.ninerow1{
+    position: relative;
+    animation: slideUp 2s ease forwards;
+}
+@keyframes slideUp{
+    to{
+        left:0px;
+    }
+}
+
+
+
+
+
+@media screen and (min-width:600px) and (max-width:900px){
+    .ninecard{
+        width: 90%;
+        flex-direction: row;   
+    }
+
+    .ninerow1, .ninerow2{
+        padding: 20px;
+    }
+
+    .buttoken{
+        font-size: 30px;  
+    }
+}
+@media screen and (max-width:600px){
+
+    .ninecard{
+        flex-direction: column;  
+        width: 95%;
+    }
+
+    .ninerow1, .ninerow2{
+        width: 100%;
+        padding: 20px;
+    }
+
+    .fristnine,
+    .secondnine,
+    .thirdnine,
+    .frouthnine,
+    .fivenine{
+        font-size: 30px;  
+    }
+
+    .buttoken{
+        font-size: 25px;
+        width: 100%;
+    }
+
+}
+.nineimage{
+    font-size: 40px;
+}
+.datenine{
+    color:white
+}
+.feb{
+    color:white;
+}
+.tokens{
+    color:white;
+}
+.chn{
+    color:white;
+}
+.hard{
+    color:white;
+}
+.million1{
+    color:white;
+}
+.million{
+    color:white;
+}
+.soft{
+    color:white
+}
+.rate{
+    color:white;
+}
+.ETH{
+    color:white;
+}
+.ninerow2{
+ width: 50%;   
+    padding-right: 200px;
+    margin: 0; 
+    min-height:600px;
+   /* border: 2px solid black;*/
+    background-color: #242424;
+     margin-top: 400px;
+    position: relative;
+    animation: slideUp 2s ease forwards;
+
+}
+@keyframes slideUp{
+    from{
+        transform: translateY(500px); 
+        opacity: 0;
+    }
+    to{
+        transform: translateY(0);     
+        opacity: 1;
+        left:-250px
+    }
+}
+.participate{
+    color:orange;
+    text-align: center;
+}
+.ico{
+    color:white;
+}
+.fristnine{
+    color:white;
+    font-size: 60px;
+}
+.secondnine{
+    color:white;
+    font-size: 60px;
+    margin-left: 20px;
+}
+.thirdnine{
+    color:white;
+    font-size: 60px;
+    margin-left: 20px;
+}
+.frouthnine{
+    color:white;
+    font-size: 60px;
+    margin-left: 20px;
+}
+.fivenine{
+    color:white;
+    font-size: 60px;
+    margin-left: 20px;
+}
+.weeksnine{
+    color:white;
+    font-size: 22px;
+}
+.Daysnine{
+    color:white;
+    font-size: 25px;
+    margin-left: 22px;
+}
+.hoursnine{
+    color:white;
+    font-size: 25px;
+    margin-left: 22px;
+}
+.minutenine{
+    color:white;
+    font-size: 25px;
+    margin-left: 22px;
+}
+.secondsnine{
+    color:white;
+    font-size: 25px;
+    margin-left: 22px;
+}
+.buttoken{
+    color: black;
+    background-color: orange;
+   font-size: 60px;
+   border-radius: 10px;
+   margin-top:100px;
+}
+.tokenprice1{
+    color:white;
+    margin-top: 50px;
+}
+.payment{
+    color:white;
+    margin-top: 40px;
+}
+.nineimage1{
+    font-size:50px ;
+    margin-left: 30px;
+    margin-top: 30px;
+}
+.nineimage2{
+    font-size: 30px;
+    margin-left: 90px;
+    margin-top: -40px;
+}
+.nineimage3{
+    font-size: 50px;
+    margin-left: 150px;
+    margin-top: -50px;
+}
+.nineimage4{
+    font-size: 50px;
+    margin-left: 210px;
+    margin-top: -60px;
+}
+
+
+
+/*ten container */
+
+
+#Contacts{
+    width: 100%;
+    min-height: 300px;
+  /*  border: 2px solid black;*/
+    background-color: #242424;
+}
+
+.jnln{
+    color:white;
+    margin-left: 200px;
+}
+.tenpara{
+    color:white;
+    margin-left: 200px;
+
+}
+.tenimage1{
+    margin-left: 200px;
+    
+}
+.tenimage2{
+    margin-left: 260px;
+    margin-top: -30px;
+}
+.tenimage3{
+    margin-left: 315px;
+    margin-top: -35px;
+}
+.tenpara1{
+    margin-left: 200px;
+    color:white;
+}
+.tenpara2{
+    margin-left: 200px;
+    color:white;
+}
+.tensecond{
+    color:white;
+    margin-left: 580px;
+    margin-top: -195px;
+    font-size: 30px;
+}
+.tensecond1{
+    color:white;
+    margin-top: 15px;
+    margin-left: 580px;
+}
+.tensecond2{
+    color:white;
+    margin-left: 580px;
+    margin-top: 14px;
+}
+.tensecond3{
+    color:white;
+    margin-left: 1000px;
+    margin-top: -95px;
+    font-size: 30px;
+}
+.tensecond4{
+    margin-left: 1000px;
+    margin-top: 10px;
+}
+.lastten{
+    margin-left: 1050px;
+    color:white;
+    margin-top: -130px;
+    
+}
+.tensecond6{
+     margin-left: 1000px;
+    margin-top: 3px;
+}
+.numberindia{
+     margin-left: 1050px;
+    color:white;
+    margin-top: 15px;
+}
+.tensecond7{
+      margin-left: 1000px;
+    margin-top: 3px;
+}
+.compnany{
+      margin-left: 1050px;
+    color:white;
+    margin-top: 15px;
+}
+.tensecond8{
+     margin-left: 1000px;
+    margin-top: 3px;
+}
+.monday{
+     margin-left: 1050px;
+    color:white;
+    margin-top: 15px;
+}
+#homepage{
+    margin-left: 1300px;
+    margin-top: 40px;
+    font-size: 40px;
+}
+
+@media screen and (min-width:600px) and (max-width:900px){
+.jnln,.tenpara,.tenimage1,.tenimage2,.tenimage3,.tenpara1,.tenpara2{
+    position: relative;
+    left:-200px;
+}
+.tensecond,.tensecond1,.tensecond2{
+    margin-left: 400px;
+
+}
+.tensecond3{
+    margin-left: 0px;
+    margin-top: 90px;
+}
+.tensecond4{
+    margin-left: 0px;
+}
+.lastten{
+    margin-top: -138px;
+    margin-left: 40px;
+}
+.tensecond6{
+    margin-left: 0px;
+}
+.numberindia{
+     margin-left: 40px;
+}
+.tensecond7{
+ margin-left: 0px;
+}
+.compnany{
+ margin-left: 40px;
+}
+.tensecond8{
+     margin-left: 0px;
+}
+.monday{
+     margin-left: 40px;
+}
+
+}
+@media screen and (max-width:599px){
+    .jnln,.tenpara,.tenimage1,.tenimage2,.tenimage3,.tenpara1,.tenpara2{
+    position: relative;
+    left:-200px;
+   
+}
+.tensecond,.tensecond1,.tensecond2{
+    margin-left: 0px;
+    margin-top:60px
+
+}
+.tensecond3{
+    margin-left: 0px;
+    margin-top: 90px;
+}
+.tensecond4{
+    margin-left: 0px;
+}
+.lastten{
+    margin-top: -138px;
+    margin-left: 40px;
+}
+.tensecond6{
+    margin-left: 0px;
+}
+.numberindia{
+     margin-left: 40px;
+}
+.tensecond7{
+ margin-left: 0px;
+}
+.compnany{
+ margin-left: 40px;
+}
+.tensecond8{
+     margin-left: 0px;
+}
+.monday{
+     margin-left: 40px;
+}
+}
